@@ -1,1 +1,0 @@
-This is the first project that I create for my portafolio of freelancer
