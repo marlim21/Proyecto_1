@@ -1,0 +1,13 @@
+# Entorno virtual y Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Datos locales y secretos
+.env
+*.sqlite3
+*.db
+
+# VS Code y macOS
+.vscode/
+.DS_Store
